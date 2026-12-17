@@ -4,6 +4,7 @@
 **Clasificación:** Ultra secreto
 **Líder de misión:** Mystique
 **Estado:** 🔴 En planificación temprana
+*Plan para commitear*
 
 ---
 
