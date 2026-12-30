@@ -10,7 +10,7 @@
 
 
 
-# 🦹‍♂️ La Legión del Mal - desde remoto y local
+# 🦹‍♂️ La Legión del Mal - desde remoto y local - Solo local
 
 * clase del pull request 
 
