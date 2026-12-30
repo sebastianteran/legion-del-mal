@@ -11,7 +11,7 @@
 
 
 # 🦹‍♂️ La Legión del Mal - desde remoto y local - Solo local
-
+## Es un grupo de Git
 * clase del pull request 
 
 > _"El mundo no se conquista con fuerza bruta, se conquista con un buen plan y control de versiones."_
