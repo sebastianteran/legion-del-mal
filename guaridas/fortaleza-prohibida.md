@@ -6,6 +6,8 @@
 **Estado:** 🟢 Operativa
 
 ---
+### Recordatorio:
+##### Cambiar el nombre del archivo a fortaleza de la soledad
 
 ## Descripción general
 
